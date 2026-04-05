@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Model files (consider using Git LFS for large models)
+*.pt
+*.pth
+*.onnx
+
+# Dataset (if you want to exclude images)
+# dataset/images/
+# dataset/test/images/
+# dataset/train/images/
+# dataset/valid/images/
+
+# Runs and outputs
+runs/
+temp/
